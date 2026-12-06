@@ -226,42 +226,67 @@ st.markdown("""
         border-radius: 8px;
     }
 
-    .btn-hijau button {
+    /* Tombol hijau: teks Start Analisis Sekarang & Proses Analisis putih */
+    .btn-hijau button,
+    .btn-hijau button p,
+    .btn-hijau button span,
+    .btn-hijau button div {
         background-color: #16a34a !important;
         color: #ffffff !important;
         border: 1px solid #15803d !important;
     }
-    .btn-hijau button:hover {
+    .btn-hijau button:hover,
+    .btn-hijau button:hover p,
+    .btn-hijau button:hover span,
+    .btn-hijau button:hover div {
         background-color: #15803d !important;
         color: #ffffff !important;
     }
 
-    .btn-merah button {
+    .btn-merah button,
+    .btn-merah button p,
+    .btn-merah button span,
+    .btn-merah button div {
         background-color: #dc2626 !important;
         color: #ffffff !important;
         border: 1px solid #b91c1c !important;
     }
-    .btn-merah button:hover {
+    .btn-merah button:hover,
+    .btn-merah button:hover p,
+    .btn-merah button:hover span,
+    .btn-merah button:hover div {
         background-color: #b91c1c !important;
         color: #ffffff !important;
     }
 
-    .btn-pink button {
+    .btn-pink button,
+    .btn-pink button p,
+    .btn-pink button span,
+    .btn-pink button div {
         background-color: #f472b6 !important;
         color: #0f172a !important;
         border: 1px solid #ec4899 !important;
     }
-    .btn-pink button:hover {
+    .btn-pink button:hover,
+    .btn-pink button:hover p,
+    .btn-pink button:hover span,
+    .btn-pink button:hover div {
         background-color: #ec4899 !important;
         color: #ffffff !important;
     }
 
-    .btn-biru button {
+    .btn-biru button,
+    .btn-biru button p,
+    .btn-biru button span,
+    .btn-biru button div {
         background-color: #2563eb !important;
         color: #ffffff !important;
         border: 1px solid #1d4ed8 !important;
     }
-    .btn-biru button:hover {
+    .btn-biru button:hover,
+    .btn-biru button:hover p,
+    .btn-biru button:hover span,
+    .btn-biru button:hover div {
         background-color: #1d4ed8 !important;
         color: #ffffff !important;
     }
